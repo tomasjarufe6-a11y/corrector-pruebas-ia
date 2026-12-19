@@ -1,0 +1,148 @@
+{
+  "alumno": "A02",
+  "evaluacion": "EJEMPLO-AlgebraLineal",
+  "estado": "verificada",
+  "paginas": [
+    "pag01.jpg"
+  ],
+  "ubicaciones": {
+    "P1": {
+      "pagina": "pag01.jpg",
+      "y": 0.11
+    },
+    "P2": {
+      "pagina": "pag01.jpg",
+      "y": 0.51
+    }
+  },
+  "comentario_general": "",
+  "criterios": [
+    {
+      "id": "P1.a.1",
+      "puntaje": 15,
+      "max": 15,
+      "evidencia": "Escribe $\\det A = 6 - 1 = 5$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P1.b.1",
+      "puntaje": 15,
+      "max": 15,
+      "evidencia": "La adjunta aparece dentro de la inversa: $\\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P1.b.2",
+      "puntaje": 20,
+      "max": 20,
+      "evidencia": "Escribe $A^{-1} = \\frac{1}{5}\\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P2.1",
+      "puntaje": 10,
+      "max": 10,
+      "evidencia": "Escribe $(4-\\lambda)(3-\\lambda) - 2\\cdot 1 = 0$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P2.2",
+      "puntaje": 10,
+      "max": 10,
+      "evidencia": "Escribe $\\lambda^2 - 7\\lambda + 10 = 0$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P2.3",
+      "puntaje": 10,
+      "max": 10,
+      "evidencia": "Escribe $(\\lambda-2)(\\lambda-5) = 0 \\to \\lambda = 2, 5$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P2.4",
+      "puntaje": 0,
+      "max": 10,
+      "evidencia": "Después de los valores propios no hay más desarrollo.",
+      "justificacion": "No entrega vector propio para $\\lambda = 2$: la respuesta termina en los valores propios.",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": "",
+      "tipo_error": "omision",
+      "marcas": [
+        {
+          "pagina": "pag01.jpg",
+          "x0": 0.075,
+          "y0": 0.731,
+          "x1": 0.745,
+          "y1": 0.822,
+          "tipo": "error",
+          "nota": "Faltan los vectores propios",
+          "escribio": "(nada después de $\\lambda = 2, 5$)",
+          "debia": "$v = \\begin{pmatrix} 1 \\\\ -2 \\end{pmatrix}$ para $\\lambda = 2$"
+        }
+      ]
+    },
+    {
+      "id": "P2.5",
+      "puntaje": 0,
+      "max": 10,
+      "evidencia": "Después de los valores propios no hay más desarrollo.",
+      "justificacion": "No entrega vector propio para $\\lambda = 5$.",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": "",
+      "tipo_error": "omision",
+      "marcas": [
+        {
+          "pagina": "pag01.jpg",
+          "x0": 0.075,
+          "y0": 0.731,
+          "x1": 0.745,
+          "y1": 0.822,
+          "tipo": "error",
+          "nota": "Falta el vector propio de λ = 5",
+          "escribio": "(nada)",
+          "debia": "$v = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$ para $\\lambda = 5$"
+        }
+      ]
+    }
+  ],
+  "resultado": {
+    "puntaje": 80,
+    "puntaje_max": 100,
+    "nota": 80,
+    "por_pregunta": [
+      {
+        "id": "P1",
+        "puntaje": 50,
+        "max": 50
+      },
+      {
+        "id": "P2",
+        "puntaje": 30,
+        "max": 50
+      }
+    ],
+    "criterios_por_revisar": [],
+    "calculado": "2026-12-19T14:44:59"
+  }
+}

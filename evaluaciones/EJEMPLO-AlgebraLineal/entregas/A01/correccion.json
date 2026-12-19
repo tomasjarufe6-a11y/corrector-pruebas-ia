@@ -1,0 +1,177 @@
+{
+  "alumno": "A01",
+  "evaluacion": "EJEMPLO-AlgebraLineal",
+  "estado": "verificada",
+  "paginas": [
+    "pag01.jpg"
+  ],
+  "ubicaciones": {
+    "P1": {
+      "pagina": "pag01.jpg",
+      "y": 0.11
+    },
+    "P2": {
+      "pagina": "pag01.jpg",
+      "y": 0.51
+    }
+  },
+  "comentario_general": "Los dos descuentos son errores de signo: conviene comprobar la adjunta y cada vector propio sustituyendo.",
+  "criterios": [
+    {
+      "id": "P1.a.1",
+      "puntaje": 15,
+      "max": 15,
+      "evidencia": "Escribe $\\det A = 2\\cdot 3 - 1\\cdot 1 = 5$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P1.b.1",
+      "puntaje": 0,
+      "max": 15,
+      "evidencia": "Escribe $\\operatorname{adj} A = \\begin{pmatrix} 3 & 1 \\\\ -1 & 2 \\end{pmatrix}$.",
+      "justificacion": "En la adjunta, la entrada de arriba a la derecha debe cambiar de signo: es $-1$ y escribe $1$.",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": "",
+      "tipo_error": "calculo",
+      "marcas": [
+        {
+          "pagina": "pag01.jpg",
+          "x0": 0.304,
+          "y0": 0.243,
+          "x1": 0.489,
+          "y1": 0.335,
+          "tipo": "error",
+          "nota": "Entrada (1,2): escribe 1, corresponde −1",
+          "escribio": "$\\begin{pmatrix} 3 & 1 \\\\ -1 & 2 \\end{pmatrix}$",
+          "debia": "$\\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$"
+        }
+      ]
+    },
+    {
+      "id": "P1.b.2",
+      "puntaje": 20,
+      "max": 20,
+      "evidencia": "Escribe $A^{-1} = \\frac{1}{5}\\begin{pmatrix} 3 & 1 \\\\ -1 & 2 \\end{pmatrix}$.",
+      "justificacion": "Divide correctamente por $\\det A = 5$ su propia adjunta; el signo equivocado viene de P1.b.1 (arrastre desde P1.b.1).",
+      "confianza": "media",
+      "revisar": true,
+      "motivo_revision": "¿Se otorga por arrastre? La inversa final es incorrecta solo por el signo ya descontado en la adjunta. Si se exige la inversa correcta, serían 0.",
+      "puntaje_alternativo": 0,
+      "marcas": [
+        {
+          "pagina": "pag01.jpg",
+          "x0": 0.304,
+          "y0": 0.338,
+          "x1": 0.489,
+          "y1": 0.43,
+          "tipo": "duda",
+          "nota": "Mismo signo de la adjunta: ¿arrastre?",
+          "escribio": "$\\frac{1}{5}\\begin{pmatrix} 3 & 1 \\\\ -1 & 2 \\end{pmatrix}$",
+          "debia": "$\\frac{1}{5}\\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$"
+        }
+      ]
+    },
+    {
+      "id": "P2.1",
+      "puntaje": 10,
+      "max": 10,
+      "evidencia": "Escribe $\\det(B-\\lambda I) = (4-\\lambda)(3-\\lambda) - 2 = 0$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P2.2",
+      "puntaje": 10,
+      "max": 10,
+      "evidencia": "Escribe $\\lambda^2 - 7\\lambda + 10 = 0$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P2.3",
+      "puntaje": 10,
+      "max": 10,
+      "evidencia": "Escribe $\\lambda = 2$, $\\lambda = 5$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": ""
+    },
+    {
+      "id": "P2.4",
+      "puntaje": 0,
+      "max": 10,
+      "evidencia": "Para $\\lambda = 2$ plantea $2x + y = 0$ y responde $v = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$.",
+      "justificacion": "Su propia ecuación $2x + y = 0$ da $y = -2x$; el vector $(1, 2)$ no la cumple: $2\\cdot 1 + 2 = 4 \\neq 0$.",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": "",
+      "tipo_error": "calculo",
+      "marcas": [
+        {
+          "pagina": "pag01.jpg",
+          "x0": 0.157,
+          "y0": 0.735,
+          "x1": 0.279,
+          "y1": 0.826,
+          "tipo": "error",
+          "nota": "No cumple 2x + y = 0: falta el signo menos",
+          "escribio": "$\\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$",
+          "debia": "$\\begin{pmatrix} 1 \\\\ -2 \\end{pmatrix}$"
+        }
+      ]
+    },
+    {
+      "id": "P2.5",
+      "puntaje": 10,
+      "max": 10,
+      "evidencia": "Para $\\lambda = 5$ plantea $-x + y = 0$ y responde $v = \\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix}$, múltiplo de $(1, 1)$.",
+      "justificacion": "",
+      "confianza": "alta",
+      "revisar": false,
+      "motivo_revision": "",
+      "marcas": [
+        {
+          "pagina": "pag01.jpg",
+          "x0": 0.491,
+          "y0": 0.824,
+          "x1": 0.613,
+          "y1": 0.916,
+          "tipo": "correcto",
+          "nota": "Múltiplo de (1, 1): se acepta",
+          "escribio": "$\\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix}$",
+          "debia": "$\\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$ o cualquier múltiplo"
+        }
+      ]
+    }
+  ],
+  "resultado": {
+    "puntaje": 75,
+    "puntaje_max": 100,
+    "nota": 75,
+    "por_pregunta": [
+      {
+        "id": "P1",
+        "puntaje": 35,
+        "max": 50
+      },
+      {
+        "id": "P2",
+        "puntaje": 40,
+        "max": 50
+      }
+    ],
+    "criterios_por_revisar": [
+      "P1.b.2"
+    ],
+    "calculado": "2026-12-19T14:44:59"
+  }
+}

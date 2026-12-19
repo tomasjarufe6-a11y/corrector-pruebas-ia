@@ -1,0 +1,17 @@
+﻿alumno;criterio;max;puntaje_modelo;puntaje_humano;puntaje_final;confianza;revisar;justificacion
+A01;P1.a.1;15;15;;15;alta;False;
+A01;P1.b.1;15;0;;0;alta;False;En la adjunta, la entrada de arriba a la derecha debe cambiar de signo: es $-1$ y escribe $1$.
+A01;P1.b.2;20;20;;20;media;True;"Divide correctamente por $\det A = 5$ su propia adjunta; el signo equivocado viene de P1.b.1 (arrastre desde P1.b.1)."
+A01;P2.1;10;10;;10;alta;False;
+A01;P2.2;10;10;;10;alta;False;
+A01;P2.3;10;10;;10;alta;False;
+A01;P2.4;10;0;;0;alta;False;"Su propia ecuación $2x + y = 0$ da $y = -2x$; el vector $(1, 2)$ no la cumple: $2\cdot 1 + 2 = 4 \neq 0$."
+A01;P2.5;10;10;;10;alta;False;
+A02;P1.a.1;15;15;;15;alta;False;
+A02;P1.b.1;15;15;;15;alta;False;
+A02;P1.b.2;20;20;;20;alta;False;
+A02;P2.1;10;10;;10;alta;False;
+A02;P2.2;10;10;;10;alta;False;
+A02;P2.3;10;10;;10;alta;False;
+A02;P2.4;10;0;;0;alta;False;No entrega vector propio para $\lambda = 2$: la respuesta termina en los valores propios.
+A02;P2.5;10;0;;0;alta;False;No entrega vector propio para $\lambda = 5$.

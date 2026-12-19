@@ -1,0 +1,25 @@
+# Pruebas de alumnos y resultados: nunca se publican
+evaluaciones/*
+!evaluaciones/EJEMPLO-AlgebraLineal/
+evaluaciones/EJEMPLO-AlgebraLineal/entregas/*/zoom/
+evaluaciones/EJEMPLO-AlgebraLineal/entregas/*/originales/
+evaluaciones/EJEMPLO-AlgebraLineal/clasificacion/
+
+# Lo aprendido con correcciones reales (registro y métricas locales)
+aprendizajes/registro.jsonl
+aprendizajes/metricas.md
+
+# Material de terceros usado para validar (derechos de sus dueños) y corridas completas
+validacion/ap/
+validacion/checkmat/
+validacion/descargas/
+validacion/corridas/
+validacion/_verdad/
+validacion/capturas/
+validacion/registro_validacion.jsonl
+
+# Archivos locales
+__pycache__/
+*.pyc
+.taste-skill/
+.claude/settings.local.json

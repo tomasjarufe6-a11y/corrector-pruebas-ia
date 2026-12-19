@@ -1,0 +1,15 @@
+{
+  "evaluacion": "EJEMPLO-AlgebraLineal",
+  "asignatura": "Álgebra Lineal",
+  "creada": "2026-12-19T14:44:58",
+  "escala": {
+    "tipo": "directa",
+    "nota_min": 0,
+    "nota_max": 100,
+    "nota_aprobacion": 55,
+    "decimales": 0
+  },
+  "calibrada": false,
+  "anonimo": true,
+  "permitir_sobre_maximo": false
+}

@@ -1,0 +1,129 @@
+{
+  "evaluacion": "EJEMPLO-C1",
+  "asignatura": "Álgebra Lineal",
+  "puntaje_total": 100,
+  "reglas": {
+    "arrastre_de_error": true,
+    "metodos_alternativos": true,
+    "resultado_sin_desarrollo": "solo_criterio_resultado",
+    "notas": "Sin descuento por notación salvo que cambie el significado."
+  },
+  "preguntas": [
+    {
+      "id": "P1",
+      "titulo": "Sistema de ecuaciones con parámetro",
+      "enunciado": "Considere el sistema x + y + z = 1, x + 2y + az = 2, x + ay + 2z = 2. Determine para qué valores de a el sistema tiene solución única, infinitas soluciones o ninguna.",
+      "solucion": "Matriz ampliada [1 1 1 | 1; 1 2 a | 2; 1 a 2 | 2]. F2-F1, F3-F1: [1 1 1 | 1; 0 1 a-1 | 1; 0 a-1 1 | 1]. F3-(a-1)F2: [0 0 1-(a-1)^2 | 1-(a-1)] = [0 0 a(2-a) | 2-a]. Si a≠0 y a≠2: única. Si a=2: infinitas. Si a=0: ninguna.",
+      "puntaje": 40,
+      "criterios": [
+        {
+          "id": "P1.1",
+          "descripcion": "Escribe la matriz ampliada del sistema (o plantea la eliminación de forma equivalente)",
+          "puntaje": 5,
+          "tipo": "planteamiento"
+        },
+        {
+          "id": "P1.2",
+          "descripcion": "Escalona hasta una forma triangular equivalente por filas a la original",
+          "puntaje": 15,
+          "tipo": "procedimiento",
+          "niveles": [
+            {"puntaje": 10, "descripcion": "Un solo error aritmético; el resto del escalonamiento es coherente"},
+            {"puntaje": 5, "descripcion": "Dos o más errores aritméticos, pero las operaciones fila son válidas y llega a forma triangular"}
+          ],
+          "notas": "Cualquier secuencia válida de operaciones fila. La forma escalonada no es única."
+        },
+        {
+          "id": "P1.3",
+          "descripcion": "Identifica los valores críticos del parámetro (a = 0 y a = 2) a partir de su forma escalonada",
+          "puntaje": 8,
+          "tipo": "resultado",
+          "depende_de": ["P1.2"],
+          "niveles": [
+            {"puntaje": 4, "descripcion": "Identifica solo uno de los dos valores críticos"}
+          ]
+        },
+        {
+          "id": "P1.4",
+          "descripcion": "Concluye correctamente el caso de solución única (a ≠ 0 y a ≠ 2)",
+          "puntaje": 4,
+          "tipo": "justificacion",
+          "depende_de": ["P1.3"]
+        },
+        {
+          "id": "P1.5",
+          "descripcion": "Concluye correctamente el caso de infinitas soluciones (a = 2)",
+          "puntaje": 4,
+          "tipo": "justificacion",
+          "depende_de": ["P1.3"]
+        },
+        {
+          "id": "P1.6",
+          "descripcion": "Concluye correctamente el caso sin solución (a = 0)",
+          "puntaje": 4,
+          "tipo": "justificacion",
+          "depende_de": ["P1.3"]
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "titulo": "Subespacio y base",
+      "enunciado": "Sea W = {(x, y, z) en R^3 : x - 2y + z = 0}. (a) Demuestre que W es subespacio de R^3. (b) Encuentre una base de W y su dimensión.",
+      "solucion": "(a) 0 ∈ W; si u, v ∈ W y c escalar, u + cv cumple la ecuación. (b) x = 2y - z, base {(2,1,0), (-1,0,1)}, dim W = 2.",
+      "puntaje": 60,
+      "criterios": [
+        {
+          "id": "P2.a.1",
+          "descripcion": "Verifica que el vector nulo pertenece a W (o que W es no vacío)",
+          "puntaje": 5,
+          "tipo": "justificacion"
+        },
+        {
+          "id": "P2.a.2",
+          "descripcion": "Demuestra la clausura bajo la suma con vectores genéricos",
+          "puntaje": 10,
+          "tipo": "justificacion",
+          "notas": "Un ejemplo numérico no es una demostración: vale 0."
+        },
+        {
+          "id": "P2.a.3",
+          "descripcion": "Demuestra la clausura bajo el producto por escalar con vector y escalar genéricos",
+          "puntaje": 10,
+          "tipo": "justificacion",
+          "notas": "Se acepta probar ambas clausuras juntas con u + cv: en ese caso se otorgan P2.a.2 y P2.a.3."
+        },
+        {
+          "id": "P2.b.1",
+          "descripcion": "Despeja una variable y expresa el vector genérico de W en función de dos parámetros",
+          "puntaje": 10,
+          "tipo": "procedimiento"
+        },
+        {
+          "id": "P2.b.2",
+          "descripcion": "Entrega dos vectores que generan W",
+          "puntaje": 10,
+          "tipo": "resultado",
+          "depende_de": ["P2.b.1"],
+          "notas": "Cualquier par de vectores linealmente independientes que cumplan x - 2y + z = 0."
+        },
+        {
+          "id": "P2.b.3",
+          "descripcion": "Justifica que los generadores son linealmente independientes",
+          "puntaje": 10,
+          "tipo": "justificacion",
+          "niveles": [
+            {"puntaje": 5, "descripcion": "Afirma que son l.i. sin argumento"}
+          ]
+        },
+        {
+          "id": "P2.b.4",
+          "descripcion": "Indica dim W = 2",
+          "puntaje": 5,
+          "tipo": "resultado",
+          "depende_de": ["P2.b.2"]
+        }
+      ]
+    }
+  ]
+}
